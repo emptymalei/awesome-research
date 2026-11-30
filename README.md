@@ -621,6 +621,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 
 * [Open Science Framework](https://osf.io/): A open science tool with a lot of integrations.
 * [AutoResearch](https://autoresearch.me/en/): Browser-based AI research system that connects literature exploration, research ideas, model implementation, GPU experiments and manuscript drafting. Private beta: apply on the site, wait for administrator approval, then set a password from the follow-up email and sign in; approved members receive 5,000 starter credits. Official pages say access is free during the beta, but this is a limited allowance, not unlimited use and not access without an account. Prices for future plans are not yet announced.
+* [AI Science Tracker](https://aisciencetracker.org/): Open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level; data under CC BY 4.0.
 
 ### Bibliography
 
