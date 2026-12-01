@@ -375,6 +375,7 @@ Notebook softwares that you can write in Markdown:
 * [JaxEdit](http://jaxedit.com/)(`Cloud`): JaxEdit doesn't provide full LaTeX support but is good enough for simple LaTeX documents and slides.
 * [SpicyChai LaTeX](https://latex.spicychai.com/)(`Cloud`): Online LaTeX editor with AI-powered template population, real-time PDF preview, and pre-built templates for resumes, papers, and more. Free anonymous renders without signup.
 * [Manulyx](https://manulyx.com/)(`Cloud`): Online LaTeX editor for writing and revising papers with co-authors: real-time co-editing, track changes, publisher templates, submission stages, response-to-reviewers letters and marked manuscripts. Free plan available.
+* [KeepThread AI LaTeX to Obsidian Fixer](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) (`Web`): Free browser-only converter that turns ChatGPT, Claude, and DeepSeek `\[ \]` / `\( \)` math delimiters and `<think>` blocks into clean Obsidian MathJax syntax without touching code blocks or uploading data [Free].
 
 
 **You can also host one using your own machine.**
