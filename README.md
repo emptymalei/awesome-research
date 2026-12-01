@@ -257,6 +257,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 
 > Just use [Visual Studio Code](https://code.visualstudio.com/).
 
+* [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector): Estimates the share of an English text (50 words or more) that reads as AI-written, with a verdict and per-segment scores. A probabilistic estimate, not proof. Free check in the browser.
 * [Hemingway App](https://hemingwayapp.com/): Highlights complex sentences, point out passive voice, and suggests alternative words.
 * [proselint](https://github.com/amperser/proselint): A linter for English prose using advice from *Garner's Modern American Usage* and more.
 * [write good](https://github.com/btford/write-good): Naive JavaScript linter for English prose.
