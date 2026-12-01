@@ -364,6 +364,7 @@ Notebook softwares that you can write in Markdown:
 * [Findings](http://findingsapp.com/) (`Mac`): Notebook for experimentalists, organized research materials and notes.
 * [Notion](https://www.notion.so/) (`Win`,`Mac`,`iOS`,`Android`): Notetaking with kanban, math, calendar, table, etc.
 * [Agenda](https://agenda.com/) (`Mac`,`iOS`): Notes and GTD.
+* [KeepThread](https://keepthread.jianlanzhiwei.com/) (`Chrome`,`Edge`): Local-first browser extension that archives and incrementally syncs AI research conversations (ChatGPT, Claude, Perplexity, Gemini, DeepSeek, Grok, Kimi, GLM) into local Obsidian Markdown notes via the File System Access API while preserving KaTeX/MathML formulas, citations, and handwritten annotations [Freemium].
 
 
 #### LaTeX
