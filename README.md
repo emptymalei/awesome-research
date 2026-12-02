@@ -819,6 +819,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [MapInSeconds.com](http://www.mapinseconds.com/): Create maps with corresponding data quickly by copy-pasting from a spreadsheet.
 * [Unpay Wall](http://unpaywall.org/): legally download research papers for free.
 * [ToolStack](https://tools.mindutil.com/en): a free toolbox of 122 browser-based utilities (text, JSON, image, PDF, unit conversion, color) that run entirely client-side, with no signup and no file uploads.
+* [ToolsKo.com](https://toolsko.com): Free browser-based PDF, image and calculator tools that process files on your device, with no sign-up.
 
 -----
 
