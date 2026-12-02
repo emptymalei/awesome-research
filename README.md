@@ -328,6 +328,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [Findings](https://findingsapp.com): Your research assistant & lab notebook, all in one app.
 * [Learnly AI](https://learnlyai.co.uk/): AI-powered academic assistant for students, featuring smart note-taking from lectures, PDFs and videos, essay writing with literature review, and AI presentation generator.
 * [Glasp](https://glasp.co): Web and YouTube highlighter with AI summaries and notes, plus Kindle highlights import. Browser extensions, iOS and Android apps, and an MCP server; export to Notion, Obsidian and Zotero.
+* [1234asdf](https://1234asdf.com/?utm_source=awesome-research&utm_medium=referral&utm_campaign=directories): Saves articles and web pages from Android or Chrome, pulls out the key points with the exact source line for each, and lets you search your reading later by what it said.
 
 ### Editors
 
