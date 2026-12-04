@@ -370,6 +370,7 @@ Notebook softwares that you can write in Markdown:
 
 
 * [Overleaf](https://www.overleaf.com/)(`Cloud`): Built in version control, Dropbox and GitHub integration, preview, cooperation, simple UI. It also provides a lot of templates.
+* [Bibby](https://trybibby.com)(`Cloud`): AI LaTeX editor for researchers. Literature search with citation insertion, AI co-author for writing, AI paper review, and real-time collaboration. Free to start.
 * [Authorea](https://www.authorea.com/)(`Cloud`): Easy to use UI. Supports both Markdown and LaTeX.
 * [Papeeria](https://www.papeeria.com)(`Cloud`): Just another online LaTeX and Markdown with plot compiler and collaborations.
 * [JaxEdit](http://jaxedit.com/)(`Cloud`): JaxEdit doesn't provide full LaTeX support but is good enough for simple LaTeX documents and slides.
