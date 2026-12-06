@@ -463,6 +463,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 
 * [Caffeine](https://itunes.apple.com/us/app/caffeine/id411246225) (`Mac`): As simple as a single click.
 * [Amphetamine](https://itunes.apple.com/us/app/amphetamine/id937984704?mt=12) (`Mac`): More configurations involved and more intelligent.
+* [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) (`Windows`): Turns the laptop panel off while the machine keeps running, so long jobs and talks never hit a locked screen; press any key to wake.
 
 
 ### Online Load and Edit
