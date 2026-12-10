@@ -381,6 +381,7 @@ Notebook softwares that you can write in Markdown:
 
 
 * [Overleaf Source Code](https://github.com/overleaf/overleaf): Overleaf open sourced their codes. This is a great move I would say.
+* [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro): Open-source, self-hosted Overleaf based on Overleaf Community Edition, with track changes, SSO, GitHub/GitLab/Dropbox sync, Zotero and Mendeley integration and sandboxed compiles.
 * [TeXStudio](http://www.texstudio.org) - Cross-platform LaTeX editor that stems from TeXMaker.
 * [WinEdt](http://www.winedt.com) - The LaTeX editor many people swear by.
 * [TeXnicCenter](http://www.texniccenter.org) - A quite old but free and decent editor for LaTeX.
