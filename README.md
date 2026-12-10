@@ -199,6 +199,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 #### Engineering
 
 * [Open Energy Information (OpenEI)](http://en.openei.org/wiki/Main_Page) (`Lookup`): Wiki of collections of energy information
+* [PedalSort Classic Guitar Pedal Circuits Dataset](https://pedalsort.com/research) (`Lookup`): Open CC-BY 4.0 CSV/JSON dataset of 72 canonical analog audio effect circuits (1962–2016) with topology summaries, 288 technical traits, and permanent CERN Zenodo DOI (`10.5281/zenodo.25012608`) for audio DSP, virtual-analog modeling, and MIR research.
 
 #### Social Sciences
 
