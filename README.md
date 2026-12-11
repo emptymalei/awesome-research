@@ -819,6 +819,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [MapInSeconds.com](http://www.mapinseconds.com/): Create maps with corresponding data quickly by copy-pasting from a spreadsheet.
 * [Unpay Wall](http://unpaywall.org/): legally download research papers for free.
 * [ToolStack](https://tools.mindutil.com/en): a free toolbox of 122 browser-based utilities (text, JSON, image, PDF, unit conversion, color) that run entirely client-side, with no signup and no file uploads.
+* [TruthLens OpenAudit](https://ziqi.github.io/truthlens-openaudit/): Offline zero-dependency Python preflight linter and zero-network browser console for checking statistical intervals, spreadsheets, vector PDF plots, and clinical trial tables before submission.
 
 -----
 
