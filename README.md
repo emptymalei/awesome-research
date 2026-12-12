@@ -375,6 +375,7 @@ Notebook softwares that you can write in Markdown:
 * [JaxEdit](http://jaxedit.com/)(`Cloud`): JaxEdit doesn't provide full LaTeX support but is good enough for simple LaTeX documents and slides.
 * [SpicyChai LaTeX](https://latex.spicychai.com/)(`Cloud`): Online LaTeX editor with AI-powered template population, real-time PDF preview, and pre-built templates for resumes, papers, and more. Free anonymous renders without signup.
 * [Manulyx](https://manulyx.com/)(`Cloud`): Online LaTeX editor for writing and revising papers with co-authors: real-time co-editing, track changes, publisher templates, submission stages, response-to-reviewers letters and marked manuscripts. Free plan available.
+* [Alfred Scholar](https://www.alfredscholar.com/)(`Cloud`): Research workspace combining source-cited Q&A over uploaded papers, eight research agents (literature review to viva prep), and an online LaTeX editor that checks references against scholarly records before insertion; free tier includes 200 credits/month.
 
 
 **You can also host one using your own machine.**
