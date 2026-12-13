@@ -195,6 +195,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 #### Arts and Humanities
 
 * [Archaeology Data Service](http://archaeologydataservice.ac.uk/) (`Lookup`): Certified repository
+* [WinkLingo Movie English Corpus](https://github.com/nonacosa/winklingo-movie-english-resources) (`Lookup`, `CC BY 4.0`): Open dataset of 500 attested spoken film idioms with IPA, nuance notes, and clip timestamps on [HuggingFace](https://huggingface.co/datasets/pkwenda/winklingo-top-500-movie-idioms-sample) and [WinkLingo](https://winklingo.com/en/phrases).
 
 #### Engineering
 
