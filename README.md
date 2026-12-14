@@ -32,6 +32,8 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
   * [Keep The Notes](#keep-the-notes)
 * [Presentation Tools](#presentation-tools)
   * [Online Load and Edit](#online-load-and-edit)
+* [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers): Chrome extension that explains a hard paragraph where you read it, keeps every quote with its link and date, and answers PDF questions with the page.
+
   * [Use The Source](#use-the-source)
   * [IPython Notebook](#ipython-notebook)
   * [LaTeX Beamer](#latex-beamer)
