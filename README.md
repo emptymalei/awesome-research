@@ -32,8 +32,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
   * [Keep The Notes](#keep-the-notes)
 * [Presentation Tools](#presentation-tools)
   * [Online Load and Edit](#online-load-and-edit)
-* [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers): Chrome extension that explains a hard paragraph where you read it, keeps every quote with its link and date, and answers PDF questions with the page.
-
+* [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers): Chrome extension that explains a hard paragraph where you read it, keeps every quote with its link and date, and 
   * [Use The Source](#use-the-source)
   * [IPython Notebook](#ipython-notebook)
   * [LaTeX Beamer](#latex-beamer)
@@ -820,7 +819,8 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [Online Whiteboard](https://awwapp.com): A simple online whiteboard that users can collaborate; Good for online meetings.
 * [MapInSeconds.com](http://www.mapinseconds.com/): Create maps with corresponding data quickly by copy-pasting from a spreadsheet.
 * [Unpay Wall](http://unpaywall.org/): legally download research papers for free.
-* [ToolStack](https://tools.mindutil.com/en): a free toolbox of 122 browser-based utilities (text, JSON, image, PDF, unit conversion, color) that run entirely client-side, with no signup and no file uploads.
+* [ToolStack](https://tools.mindutil.com/en): a free toolbox of 122 browser-based utilities (text, JSON, image, PDF, unit conversion, color) that run entirely client-side, with no signup and no file 
+* [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers): Chrome extension that explains a hard paragraph where you read it, keeps every quote with its link and date, and answers PDF questions with the page.uploads.
 
 -----
 
