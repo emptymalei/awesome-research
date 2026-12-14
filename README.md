@@ -185,6 +185,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [GenBank](https://www.ncbi.nlm.nih.gov/genbank/) (`Lookup`): Genetic sequence database
 * [National Centers for Environmental Information](https://www.ncei.noaa.gov/) (`Lookup`): Weather, climate, coasts, oceans, and geophysics etc
 * [GEOSS Portal](http://www.geoportal.org) (`Lookup`): Earth science data
+* [Health Vietnam](https://healthvietnam.com/en/ai-agent) (`Lookup`, `API`): Open CC BY 4.0 multilingual health reference corpus (28 clinical specialties, 961 A–Z topics across 8 live web editions and 15 GitHub language directories, Zenodo DOI 10.5281/zenodo.25181432) with OpenAPI 3.1 JSON endpoints (`/api/search.json`, `/api/graph.json`), 41 free clinical calculators/screeners, 5 `SKILL.md` agent skills, and a zero-auth Remote MCP server at `https://healthvietnam.com/mcp`.
 
 #### Physical Sciences
 
