@@ -819,6 +819,8 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [MapInSeconds.com](http://www.mapinseconds.com/): Create maps with corresponding data quickly by copy-pasting from a spreadsheet.
 * [Unpay Wall](http://unpaywall.org/): legally download research papers for free.
 * [ToolStack](https://tools.mindutil.com/en): a free toolbox of 122 browser-based utilities (text, JSON, image, PDF, unit conversion, color) that run entirely client-side, with no signup and no file uploads.
+* [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers): Chrome extension that explains a hard paragraph where you read it, keeps every quote with its link and date, and answers PDF questions with the page.
+
 
 -----
 
