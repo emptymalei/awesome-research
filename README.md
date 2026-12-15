@@ -400,6 +400,7 @@ Use IPython Notebook to help with your research. IPython Notebook can be preview
 * [Scientific Python Lectures](https://github.com/jrjohansson/scientific-python-lectures)
 * [Reproduced Papers](http://reproduced-papers.github.io/)
 * [More](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks): For more IPython notebook on GitHub please read this enormous list.
+* [Notebook Doctor](https://uniqueoss.com/docs/notebookdoctor): Checks Python notebooks cell by cell and suggests fixes before you share or rerun them.
 
 
 
