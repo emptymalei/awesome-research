@@ -195,6 +195,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 #### Arts and Humanities
 
 * [Archaeology Data Service](http://archaeologydataservice.ac.uk/) (`Lookup`): Certified repository
+* [Library of Alexandria Catalogue](https://github.com/ltvspot/library-of-alexandria-catalogue) (`Lookup`, `Dataset`): Open catalogue of classics in modern translation, with title, author, language and edition links, as CSV and JSON (CC BY 4.0; [Zenodo DOI](https://doi.org/10.5281/zenodo.25072894)).
 
 #### Engineering
 
