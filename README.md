@@ -636,6 +636,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [org-ref](https://github.com/jkitchin/org-ref): Citations, cross-references, indexes, glossaries, and bibtex utitlies for org-mode in Emacs.
 * [ScholarRef](https://github.com/brodie-neuro/ScholarRef): Convert citation styles (APA 7, Harvard, Vancouver) directly inside Word `.docx` files.
 * [Reference Verifier](https://github.com/the-aurora-lab/reference-verifier): Checks that every reference in a .bib file or LaTeX paper exists in Crossref, OpenAlex, DBLP, arXiv or PubMed, and flags invented papers and wrong DOIs. Open source (MIT).
+* [VerifyCites Papers](https://verifycites.com/papers/?ref=gh-emptymalei): Free, open-source (MIT) browser tool that checks each citation in a draft, .docx, .pdf or .bib file against Crossref, DataCite/arXiv, OpenAlex, Europe PMC and DBLP, and flags references that don't resolve, are retracted, or whose title, authors or year don't match the record.
 
 ### Tips for Researchers
 
