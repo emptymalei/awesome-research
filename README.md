@@ -779,6 +779,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 ### Templates
 
 * [LaTeX Templates](http://www.latextemplates.com/)
+* [BookTemplatesPro](https://www.booktemplatespro.com/): Paid XeLaTeX book interior and cover templates ($29/design) for turning a manuscript into a print-ready paperback, with AI prompts that chunk and typeset the text.
 
 
 
