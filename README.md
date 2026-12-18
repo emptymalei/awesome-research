@@ -199,6 +199,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 #### Engineering
 
 * [Open Energy Information (OpenEI)](http://en.openei.org/wiki/Main_Page) (`Lookup`): Wiki of collections of energy information
+* [SlopCodeMonitor](https://slopcodemonitor.ai/): Open empirical dataset and static-analysis observatory measuring code-review friction, cognitive ownership, and dependency signals across 7,450+ open-source repositories.
 
 #### Social Sciences
 
