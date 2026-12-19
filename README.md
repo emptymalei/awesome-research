@@ -185,6 +185,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [GenBank](https://www.ncbi.nlm.nih.gov/genbank/) (`Lookup`): Genetic sequence database
 * [National Centers for Environmental Information](https://www.ncei.noaa.gov/) (`Lookup`): Weather, climate, coasts, oceans, and geophysics etc
 * [GEOSS Portal](http://www.geoportal.org) (`Lookup`): Earth science data
+* [Japanese Tea Brewing & Caffeine Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) (`Lookup`): CC-BY-4.0 CSV/JSON datasets covering 21 Japanese tea brewing profiles, 17 MAFF/MEXT/USDA/CSPI caffeine & L-theanine references, 22 cultivars, and 36 matcha latte scaling ratios.
 
 #### Physical Sciences
 
