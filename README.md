@@ -169,6 +169,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [Wolfram Alpha](http://www.wolframalpha.com/): Make graphs for functions, from your data and even more.
 * [SankeyDiagram.net](https://sankeydiagram.net/): Web-based tool for creating & sharing Sankey Diagrams from data (open-source)
 * [Scientific Figure](https://scientificfigure.com/): AI tool that draws scientific illustrations, graphical abstracts, data plots, and conference posters from a text prompt, sketch, or PDF; exports SVG and PPTX at journal column widths.
+* [3D_brain](https://3d-brain.pages.dev): Free, open-source (MIT) browser-based 3D brain atlas workbench for neuroscience researchers to explore 12 gray/white-matter and animal atlases, project MNI coordinate tables in 3D, export transparent multi-view figures, and look up regions from Zotero 7+ PDFs. [Repository](https://github.com/sonia1maslova/3D-brain).
 
 ### Datasets
 
