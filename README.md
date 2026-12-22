@@ -619,6 +619,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 
 ### Open Science
 
+* [Open Journal Systems (OJS)](https://pkp.sfu.ca/software/ojs/): Free, open-source software from the Public Knowledge Project for running a scholarly journal, from submission and peer review to publishing online; plugins, themes and tools for it are listed in [Awesome OJS](https://github.com/arsaylik/awesome-ojs).
 * [Open Science Framework](https://osf.io/): A open science tool with a lot of integrations.
 * [AutoResearch](https://autoresearch.me/en/): Browser-based AI research system that connects literature exploration, research ideas, model implementation, GPU experiments and manuscript drafting. Private beta: apply on the site, wait for administrator approval, then set a password from the follow-up email and sign in; approved members receive 5,000 starter credits. Official pages say access is free during the beta, but this is a limited allowance, not unlimited use and not access without an account. Prices for future plans are not yet announced.
 
