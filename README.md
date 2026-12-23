@@ -206,6 +206,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [Institute for Quantitative Social Science (IQSS)](http://library.harvard.edu/gdc) (`Lookup`)
 * [Voidly Censorship Index](https://voidly.ai/data) (`Lookup`, `API`): Open dataset of global internet censorship — 19.6M live OONI samples, 1.6M historical records across 119+ countries, 5,356 citable incidents with 16,822 evidence items. CC BY 4.0, REST/MCP API, [HuggingFace parquet exports](https://huggingface.co/datasets/emperor-mew/global-censorship-index).
 * [twtData X Trends Archive](https://twtdata.com/twitter-trends/) (`Lookup`): X (Twitter) trending topics by country and city, with a page for each past day; the largest countries are recorded hourly.
+* [FinHot](https://finhot.wangdada8208.xyz/en/agent) (`Lookup`, `API`): Free, no-auth bilingual (English/Chinese) financial news and macro intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with daily/weekly/monthly briefs, RSS, OpenAPI REST API, and a hosted read-only MCP server (7 tools; MIT integration/docs repo: [finhot-mcp](https://github.com/wangdada8208/finhot-mcp)).
 
 
 ### Colors
