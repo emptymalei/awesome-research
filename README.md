@@ -626,6 +626,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 
 * [ReadCube/Papers](https://www.readcube.com/): A all platform app for reference mamagement, note-taking, and more. The former Papers has been rebanded as ReadCube Papers.
 * [Mendeley](https://www.mendeley.com/): A bibliography reference manager with cloud storage and BibTeX support.
+* [Kinetix DOI to BibTeX & RIS Converter](https://kinetix.software/tools/bibtex-ris-from-doi): Browser-only tool that turns DOIs into BibTeX entries and RIS records from Crossref metadata with no sign-up.
 * [Zotero](https://www.zotero.org/): An open source bibliography reference manager with syncing and BibTeX support.
 * [Zotero Style Repository](https://www.zotero.org/styles): Find any style you need.
 * [JabRef](https://www.jabref.org/): An open source bibliography reference manager for the BibTeX format.
