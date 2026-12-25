@@ -267,6 +267,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [De-Jargonizer](http://scienceandpublic.com/): Paste your article or upload file to analyze the amount of jargon in your writing.
 * [Articlo](https://getarticlo.com/): Prepares existing Word manuscripts for a target journal with an editable document, change summary, and author checklist. Free readiness check; paid manuscript preparation.
 * [research-kit](https://github.com/zch6a/research-kit): Open command-line tools that check a paper before submission (references, numbers, anonymity, page limits), with a map of the best open projects for each stage of research.
+* [Research Partner](https://github.com/mhngu23/research-partner-agent): Self-hosted Discord and Slack bot that reviews a research group member's own paper draft with a location for every finding and looks up each cited reference in Crossref, DataCite, OpenAlex and arXiv. Open source (MIT); needs your own Claude login or API key.
 
 
 ### Hosting
