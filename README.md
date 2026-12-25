@@ -279,6 +279,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [Surge](https://surge.sh/): One command upload your static website to make it live. Surge also integrates GitHub hooks.
 * [Heroku](https://www.heroku.com/): The one that needs no explanation.
 * [AWS](https://aws.amazon.com/): Amazon AWS provide student perks.
+* [BrewPage](https://brewpage.app/): Publish an HTML report, an HTML notebook export or a Markdown note and share it by link, with an optional password [Free, no account; temporary, not an archive].
 
 > Other services such as [Digital Ocean](https://www.digitalocean.com/) are also useful when it comes to dynamic websites and cloud computing.
 
