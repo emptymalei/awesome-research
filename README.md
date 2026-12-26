@@ -642,6 +642,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [Ten Simple Rules by PLoS One](http://collections.plos.org/ten-simple-rules): Series of quick "Ten Simple Rules" articles for research scientists to manage challenges in their careers. Number of articles are life-science specific, but rest the of articles are general enough for any researcher.
 * Check the [Academic Resources and Grey Literature List](https://github.com/jivoi/awesome-osint#-academic-resources-and-grey-literature) of the [Awesome Open-Source Intelligence List](https://github.com/jivoi/awesome-osint) for search engines to search for papers.
 * [ProfScout](https://profscout.com): Finds professors most likely to reply to research cold emails, ranked by reply-fit. Freemium.
+* [Ivory Tower](https://ivory.live/share/phd-hub): Free directory aggregating 125,000+ live PhD positions, postdoctoral fellowships, research grants, conferences, and Calls for Papers from official institutional portals across 75 countries (public directories open without sign-up; free account required for full apply links, no paid tiers).
 
 ## Pacifier
 
