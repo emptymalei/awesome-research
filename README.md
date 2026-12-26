@@ -736,6 +736,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [bokeh](http://bokeh.pydata.org/en/latest/docs/quickstart.html#quickstart):  Internet required, interactive plotting.
 
 * [itermplot](https://github.com/daleroberts/itermplot): An awesome iTerm2 backend for Matplotlib, so you can plot directly in your terminal.
+* [Cyanplot](https://github.com/Yuer-1218/Cyanplot): Position legends and insets visually, then export a Matplotlib script that reproduces the layout.
 
 
 ### Graph Making
