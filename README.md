@@ -603,6 +603,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [BGPT MCP API](https://bgpt.pro/mcp/): Search scientific papers with structured full-text experimental data (methods, results, conclusions, sample sizes, limitations, quality scores — 25+ fields per paper). Works via the Model Context Protocol with Claude, Cursor, and other AI tools. Free tier: 50 searches without authentication. [Repository](https://github.com/connerlambden/bgpt-mcp). MCP registry: `io.github.connerlambden/bgpt-mcp`.
 * [JournalCompass](https://journalcompass.com): Free bilingual journal finder: CAS zones, impact factors, review times, APC/OA status and an AI journal matcher.
 * [Lacuna](https://lacuna.tiptreesystems.com): Search 2.3 million ML and AI papers, the researchers behind them, and the research directions they form; free, no account, with a read-only [MCP server](https://github.com/tiptreesystems/lacuna-research-mcp) for AI assistants.
+* [OmniDoc](https://omnidoc.top/): Translates research PDFs, LaTeX, Word, PowerPoint, and Excel across 259 languages preserving layout, tables, and formulas, extracts PDFs/scans to Markdown/JSON, and includes a free cross-platform desktop suite with an open-source MIT [MCP launcher](https://github.com/lamg-Chen/omnidoc-mcp) (`44+` documented / `56` runtime tools) for local Office, PDF, and Zotero workflows.
 
 ### Get Yourself A Citable Code for Anything
 
