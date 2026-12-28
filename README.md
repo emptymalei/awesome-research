@@ -450,6 +450,7 @@ Use IPython Notebook to help with your research. IPython Notebook can be preview
 * Some other [static site generators](#static-generator).
 
 For experimental research, eLabFTW made a online labnote system: [eLabFTW](https://www.elabftw.net/).
+* [See the Forest Atlas](https://community.obsidian.md/plugins/seetheforest-atlas): Free offline desktop Obsidian plugin that maps a local research vault as an interactive constellation to export filename-free knowledge cards and resurface forgotten notes.
 
 
 
