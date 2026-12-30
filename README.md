@@ -48,6 +48,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
   * [Investigate Papers](#investigate-papers)
   * [Get Yourself A Citable Code for Anything](#get-yourself-a-citable-code-for-anything)
   * [Open Science](#open-science)
+  * [Manuscript Submission](#manuscript-submission)
   * [Tips for Researchers](#tips-for-researchers)
 * [Pacifier](#pacifier)
 * [Online Discussions](#online-discussions)
@@ -636,6 +637,10 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 * [org-ref](https://github.com/jkitchin/org-ref): Citations, cross-references, indexes, glossaries, and bibtex utitlies for org-mode in Emacs.
 * [ScholarRef](https://github.com/brodie-neuro/ScholarRef): Convert citation styles (APA 7, Harvard, Vancouver) directly inside Word `.docx` files.
 * [Reference Verifier](https://github.com/the-aurora-lab/reference-verifier): Checks that every reference in a .bib file or LaTeX paper exists in Crossref, OpenAlex, DBLP, arXiv or PubMed, and flags invented papers and wrong DOIs. Open source (MIT).
+
+### Manuscript Submission
+
+* [mituan Manuscript Tracker](https://github.com/mituan-ai/manuscript-tracker): Chrome and Edge extension that checks journal submission systems such as ScholarOne and Editorial Manager in the background and notifies you when a manuscript's status changes. Free, runs locally, no account.
 
 ### Tips for Researchers
 
