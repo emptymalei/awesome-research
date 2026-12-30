@@ -620,6 +620,7 @@ For experimental research, eLabFTW made a online labnote system: [eLabFTW](https
 ### Open Science
 
 * [Open Science Framework](https://osf.io/): A open science tool with a lot of integrations.
+* [DOPSYCHO](https://www.dopsycho.com/demos/stroop-test-online): Free zero-signup browser behavioral experiment demos (Stroop, Reaction Time, 2-Back) with trial-level CSV export and MIT-licensed R and Python QA scripts.
 * [AutoResearch](https://autoresearch.me/en/): Browser-based AI research system that connects literature exploration, research ideas, model implementation, GPU experiments and manuscript drafting. Private beta: apply on the site, wait for administrator approval, then set a password from the follow-up email and sign in; approved members receive 5,000 starter credits. Official pages say access is free during the beta, but this is a limited allowance, not unlimited use and not access without an account. Prices for future plans are not yet announced.
 
 ### Bibliography
