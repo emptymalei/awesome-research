@@ -169,6 +169,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
 * [Wolfram Alpha](http://www.wolframalpha.com/): Make graphs for functions, from your data and even more.
 * [SankeyDiagram.net](https://sankeydiagram.net/): Web-based tool for creating & sharing Sankey Diagrams from data (open-source)
 * [Scientific Figure](https://scientificfigure.com/): AI tool that draws scientific illustrations, graphical abstracts, data plots, and conference posters from a text prompt, sketch, or PDF; exports SVG and PPTX at journal column widths.
+* [IC50 Calculator](https://ic50.jarbaslabs.dev/): Fits dose-response (4PL) curves in the browser and reports IC50/EC50 with 95% CI and Hill slope, with a journal-sized SVG or 300 dpi PNG figure; free and open source (MIT).
 
 ### Datasets
 
